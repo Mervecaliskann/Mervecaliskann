@@ -4,7 +4,8 @@ M.Sc. Data Science student at Dokuz Eylül University (thesis stage) with a B.Sc
 
 - 🎓 M.Sc. in Data Science @ Dokuz Eylül University (in progress, GPA 3.69) · B.Sc. in Electrical & Electronics Engineering
 - 🔬 Thesis: *Statistical Evaluation of Large Language Models' Performance Across Different Tasks* · 8 open-source LLMs (7–9B, two generations) on GSM8K, HumanEval and MMLU
-- 💼 AI Model Evaluator (RLHF) @ Outlier AI, part-time
+- 🎤 Oral presentation at DEUISGR 2026, 5th International Graduate Research Symposium: *Investigating the Effect of Measurement Decisions on the Evaluation of Open-Source Large Language Models*
+- 💼 Former AI Model Evaluator (RLHF) @ Outlier AI, part-time (11/2024 – 10/2026)
 - 🧪 AI & Computer Vision Engineer @ Glossa, an early-stage startup project (12/2025 – 07/2026): skin-tone analysis with OpenCV and CIELAB · 1st place, LLM Jetpack Ideathon
 - ⚡ Former project engineer in solar energy · 🌍 Top 10, EU-funded E-DATA Project
 - ✍️ I write about AI on [Medium](https://medium.com/@mervcaliskaan)
