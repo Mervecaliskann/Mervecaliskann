@@ -20,6 +20,8 @@ M.Sc. Data Science student at Dokuz Eylül University (thesis stage) with a B.Sc
 | Project | What it is | Stack |
 |---|---|---|
 | [ET₀ Irrigation Planner](https://github.com/Mervecaliskann/et0-irrigation-planner) | Irrigation need for tomato and olive in İzmir from open weather data (FAO-56 ET₀ and Kc), 10 seasons compared: annual rainfall turned out to be a poor guide, because what matters is when the rain falls. A daily root-zone water balance turns this into an irrigation calendar (2025 tomato: 12 irrigations, 766 mm) and compares furrow and drip scheduling | pandas, matplotlib, Open-Meteo API |
+| [Irrigation Monitoring](https://github.com/Mervecaliskann/irrigation-monitoring) | Daily SQL checks on a sensor-based irrigation system (synthetic season, 4 fields, 8 sensors): missing data, low battery, frozen sensors, leaks and clogged lines, turned into a plain-language report. A depth-3 decision tree predicts drying soil 6 hours ahead (recall 0.98 on a time-based test split) and runs as plain C code generated with m2cgen | PostgreSQL, scikit-learn, m2cgen, C |
+
 
 **Machine learning on meter, sensor and sales data**
 
